@@ -97,20 +97,20 @@ Docs: [Twig 3.x functions](https://twig.symfony.com/doc/3.x/functions/index.html
 Example syntax: `{{ functionName(arguments) }}`
 
  - `attribute`:  _Supported_
- - `block`: ???
- - `constant`: ???
- - `cycle`: ???
- - `date`: ???
- - `dump`: ???
- - `html_classes`: ???
- - `include`: Throws error: "include function does not exist and is not defined in the context" https://github.com/twigjs/twig.js/issues/392
- - `max`: ???
- - `min`: ???
- - `parent`: ???
- - `random`: ???
- - `range`: ???
- - `source`: ???
- - `country_timezones`: ???
+ - `block`: _Supported_
+ - `constant`: _Supported_
+ - `cycle`: _Supported_
+ - `date`: _Supported_
+ - `dump`: _Supported_
+ - `html_classes`: _Supported_
+ - `include`: _Supported_
+ - `max`: _Supported_
+ - `min`: _Supported_
+ - `parent`: _Supported_
+ - `random`: _Supported_
+ - `range`: _Supported_
+ - `source`: _Supported_
+ - `country_timezones`: _Supported_
  - `template_from_string`: ???
 
 ### Built-in Tests
