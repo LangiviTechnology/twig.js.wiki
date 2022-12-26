@@ -39,12 +39,12 @@ Example syntax: `{{ variable|filterName }}`
  - `abs`: _Supported_
  - `batch`: _Supported_
  - `capitalize`: _Supported_
- - `column`: ???
- - `convert_encoding`: N/A
- - `country_name`: ???
- - `currency_name`: ???
- - `currency_symbol`: ???
- - `data_uri`: ???
+ - `column`: _Supported_
+ - `convert_encoding`: _Supported_
+ - `country_name`: _Supported_
+ - `currency_name`: _Supported_
+ - `currency_symbol`: _Supported_
+ - `data_uri`: _Supported_
  - `date`: _Supported_
  - `date_modify`: _Supported_
  - `default`: _Supported_
@@ -52,42 +52,44 @@ Example syntax: `{{ variable|filterName }}`
  - `filter`: _Supported_
  - `first`: _Supported_
  - `format`: _Supported_
- - `format_currency`: ???
- - `format_date`: ???
- - `format_datetime`: ???
- - `format_number`: ???
- - `format_time`: ???
- - `html_to_markdown`: ???
+ - `format_currency`: _Supported_
+ - `format_date`: _Supported_
+ - `format_datetime`: _Supported_
+ - `format_number`: _Supported_
+ - `format_time`: _Supported_
+ - `html_to_markdown`: _Supported_
  - `inky_to_html`: ???
  - `inline_css`: ???
  - `join`: _Supported_
  - `json_encode`: _Supported_
- - `keys`: _Supported_
- - `language_name`: ???
+ - `keys`: ???
+ - `language_name`: _Supported_
  - `last`: _Supported_
  - `length`: _Supported_
- - `locale_name`: ???
+ - `locale_name`: _Supported_
  - `lower`: _Supported_
- - `map`: ???
- - `markdown_to_html`: ???
+ - `map`: _Supported_
+ - `markdown_to_html`: _Supported_
  - `merge`: _Supported_
  - `nl2br`: _Supported_
  - `number_format`: _Supported_
  - `raw`: ???
  - `replace`: _Supported_
+ - `reduce`: _Supported_
  - `reverse`: _Supported_
  - `round`: _Supported_
  - `slice`: _Supported_
+ - `slug`: _Supported_
  - `sort`: _Supported_
  - `spaceless`: _Supported_
  - `split`: _Supported_
  - `striptags`: _Supported_
- - `timezone_name`: ???
+ - `timezone_name`: _Supported_
  - `title`: _Supported_
  - `trim`: _Supported_
  - `u`: ???
  - `upper`: _Supported_
- - `url_encode`: _Supported_
+ - `url_encode`:  ???
     
 ### Built-in Functions
 
