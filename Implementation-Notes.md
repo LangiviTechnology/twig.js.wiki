@@ -28,7 +28,7 @@ Example syntax: `{% tagName %}`
  - `sandbox`: ???
  - `set`: _Supported_
  - `use`: _Supported_
- - `verbatim`: _Supported_
+ - `verbatim`: ???
  - `with`: _Supported_
 
 ### Built-in Filters
