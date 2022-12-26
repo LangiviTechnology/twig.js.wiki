@@ -10,7 +10,7 @@
 Docs: [Twig 3.x tags](https://twig.symfony.com/doc/3.x/tags/index.html)<br />
 Example syntax: `{% tagName %}`
 
- - `apply`: ???
+ - `apply`: _Supported_
  - `autoescape`: ???
  - `block`: _Supported_
  - `cache`: ???
