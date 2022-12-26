@@ -15,7 +15,7 @@ Example syntax: `{% tagName %}`
  - `block`: _Supported_
  - `cache`: ???
  - `deprecated`: _Supported_
- - `do`: ???
+ - `do`: _Supported_
  - `embed`: _Supported_
  - `extends`: _Supported_
  - `flush`: N/A
