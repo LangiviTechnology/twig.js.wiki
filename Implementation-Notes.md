@@ -111,7 +111,7 @@ Example syntax: `{{ functionName(arguments) }}`
  - `range`: _Supported_
  - `source`: _Supported_
  - `country_timezones`: _Supported_
- - `template_from_string`: ???
+ - `template_from_string`: _Supported_
 
 ### Built-in Tests
 
