@@ -96,7 +96,7 @@ Example syntax: `{{ variable|filterName }}`
 Docs: [Twig 3.x functions](https://twig.symfony.com/doc/3.x/functions/index.html)<br />
 Example syntax: `{{ functionName(arguments) }}`
 
- - `attribute`: ???
+ - `attribute`:  _Supported_
  - `block`: ???
  - `constant`: ???
  - `cycle`: ???
