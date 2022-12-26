@@ -24,7 +24,7 @@ Example syntax: `{% tagName %}`
  - `if`: _Supported_
  - `import`: _Supported_
  - `include`: _Supported_
- - `macro`: _Supported_
+ - `macro`: ???
  - `sandbox`: ???
  - `set`: _Supported_
  - `use`: _Supported_
