@@ -62,7 +62,7 @@ Example syntax: `{{ variable|filterName }}`
  - `inline_css`: ???
  - `join`: _Supported_
  - `json_encode`: _Supported_
- - `keys`: ???
+ - `keys`: _Supported_
  - `language_name`: _Supported_
  - `last`: _Supported_
  - `length`: _Supported_
