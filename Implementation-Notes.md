@@ -89,7 +89,7 @@ Example syntax: `{{ variable|filterName }}`
  - `trim`: _Supported_
  - `u`: ???
  - `upper`: _Supported_
- - `url_encode`:  ???
+ - `url_encode`: _Supported_
     
 ### Built-in Functions
 
