@@ -87,7 +87,7 @@ Example syntax: `{{ variable|filterName }}`
  - `timezone_name`: _Supported_
  - `title`: _Supported_
  - `trim`: _Supported_
- - `u`: ???
+ - `u`: _Supported_
  - `upper`: _Supported_
  - `url_encode`: _Supported_
     
